@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Rockscreen</string>
+    <string name="app_tagline">Les paroles sur votre écran de verrouillage</string>
+    <string name="listener_label">Service d'écoute des médias Rockscreen</string>
+
+    <!-- Écran de verrouillage -->
+    <string name="lyrics_loading">Chargement des paroles…</string>
+    <string name="lyrics_not_found">Aucune parole trouvée</string>
+    <string name="action_previous">Précédent</string>
+    <string name="action_play">Lire</string>
+    <string name="action_pause">Mettre en pause</string>
+    <string name="action_next">Suivant</string>
+    <string name="album_art">Pochette de l'album</string>
+
+    <!-- Notification plein écran affichant les paroles sur l'écran de verrouillage -->
+    <string name="channel_lock_screen">Paroles sur l'écran de verrouillage</string>
+    <string name="channel_lock_screen_desc">Affiche les paroles sur l'écran de verrouillage pendant la lecture de musique</string>
+    <string name="notif_lyrics_ready">Les paroles sont affichées sur votre écran de verrouillage</string>
+
+    <!-- Paramètres -->
+    <string name="notif_access_title">Accès aux notifications requis</string>
+    <string name="notif_access_body">Rockscreen a besoin d'accéder aux notifications pour identifier le contenu en cours de lecture. L'application consulte uniquement la session multimédia (titre, artiste, pochette et position de lecture), jamais vos autres notifications.</string>
+    <string name="notif_access_restricted_hint">Si l'interrupteur est grisé : Infos sur l'application → ⋮ → Autoriser les paramètres restreints, puis réessayez.</string>
+    <string name="open_settings">Ouvrir les paramètres</string>
+    <string name="allow">Autoriser</string>
+    <string name="status_allowed">Autorisé</string>
+
+    <string name="lock_toggle_title">Paroles sur l'écran de verrouillage</string>
+    <string name="lock_toggle_body">Afficher les paroles sur l'écran de verrouillage pendant la lecture de musique et maintenir l'écran allumé tant qu'elles sont visibles.</string>
+
+    <string name="lock_access_section">Accès à l'écran de verrouillage</string>
+    <string name="perm_notifications_title">Notifications</string>
+    <string name="perm_notifications_body">Nécessaire pour afficher les paroles sur l'écran de verrouillage lorsque vous réactivez votre téléphone.</string>
+    <string name="perm_fsi_title">Notifications plein écran</string>
+    <string name="perm_fsi_body">Android 14 et versions ultérieures nécessitent cette autorisation pour afficher les paroles sur l'écran de verrouillage.</string>
+    <string name="perm_overlay_title">Afficher par-dessus les autres applications (facultatif)</string>
+    <string name="perm_overlay_body">Solution de secours pour les téléphones qui bloquent les notifications plein écran.</string>
+
+    <string name="appearance">Apparence</string>
+    <string name="bg_intensity_title">Intensité de l'arrière-plan</string>
+    <string name="bg_intensity_body">Intensité avec laquelle les couleurs de la pochette se diffusent dans l'arrière-plan</string>
+    <string name="lyric_size_title">Taille des paroles</string>
+    <string name="lyric_size_body">Taille de la ligne de paroles actuellement affichée</string>
+    <string name="focus_title">Intensité de l'atténuation</string>
+    <string name="focus_body">Intensité avec laquelle les lignes environnantes s'estompent</string>
+    <string name="font_title">Police des paroles</string>
+    <string name="font_round">Arrondie</string>
+    <string name="font_sharp">Anguleuse</string>
+    <string name="font_serif">À empattement</string>
+    <string name="show_clock">Afficher l'horloge</string>
+</resources>
